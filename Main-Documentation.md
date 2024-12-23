@@ -4,7 +4,7 @@ Welcome to the UTN-FRSF-DSI-TP wiki!
 
 ## Etapa 1: Diseño de Entradas y Salidas
 
-<href src="https://docs.google.com/document/d/e/2PACX-1vSIUT9wnurC0YvxmIBKf2N1unk-Jsccu5RUYDhJdy0Ge_e4JbxhzIYQ3_qERpyBrkPrAage1YchZzdX/pub?embedded=true"></iframe>
+<href src="https://docs.google.com/document/d/e/2PACX-1vSIUT9wnurC0YvxmIBKf2N1unk-Jsccu5RUYDhJdy0Ge_e4JbxhzIYQ3_qERpyBrkPrAage1YchZzdX/pub?embedded=true">
 
 ## Etapa 2: Diagrama de Clases de Diseño
 
