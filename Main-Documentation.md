@@ -8,7 +8,7 @@ Welcome to the UTN-FRSF-DSI-TP wiki!
 
 ## Etapa 2: Diagrama de Clases de Diseño
 
-Diagram inside Etapa 3: Diagrama de Clases de Diseño Refinado --> 
+Diagram inside Etapa 3: Diagrama de Clases de Diseño Refinado --> [Etapa 3: Diagrama de Clases de Diseño Refinado](etapa-3-diagrama-de-clases–de-diseño-refinado)
 
 ## Etapa 3: Diagrama de Clases de Diseño Refinado
 
