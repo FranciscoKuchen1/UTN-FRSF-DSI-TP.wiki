@@ -26,9 +26,7 @@ Diagram inside Etapa 3: Diagrama de Clases de Diseño Refinado
 
 ![Etapa 4 Diagrama Entidad-Relación Tablas](https://github.com/user-attachments/assets/529d83e3-bb7a-40f2-a3ce-004f5494802d)
 
-[Take a look at any](https://viewer.diagrams.net/?
-tags=%7B%7D&lightbox=1&highlight=0000ff&layers=1&nav=1&title=Etapa%204%3A%20Diagramas%20Entidad-Relaci%C3%B3n.drawio#Uhttps%3A%2F%2Fdrive.google.com%2Fuc%3Fid%3D1W3XM6aZN4Pi9KA2UBDgkHQ24t9sd53c9%26export%3Ddownload).
-You can switch between diagrams).
+[Take a look at any](https://viewer.diagrams.net/?tags=%7B%7D&lightbox=1&highlight=0000ff&layers=1&nav=1&title=Etapa%204%3A%20Diagramas%20Entidad-Relaci%C3%B3n.drawio#Uhttps%3A%2F%2Fdrive.google.com%2Fuc%3Fid%3D1W3XM6aZN4Pi9KA2UBDgkHQ24t9sd53c9%26export%3Ddownload).
 
 ## Etapa 5: Diagramas de Secuencia del CU13, CU14, CU15 y CU16
 
