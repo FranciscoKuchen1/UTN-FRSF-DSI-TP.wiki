@@ -1,6 +1,6 @@
 Welcome to the UTN-FRSF-DSI-TP wiki!
 
-# Documentation Diagrams from draw.io.
+# UML Documentation Diagrams from draw.io.
 
 ## Etapa 1: Diseño de Entradas y Salidas
 
@@ -30,7 +30,6 @@ Diagram inside Etapa 3: Diagrama de Clases de Diseño Refinado
 
 ## Etapa 5: Diagramas de Secuencia del CU13, CU14, CU15 y CU16
 
-
 ### Etapa 5: Diagrama de Secuencia del CU13 Registrar Bedel
 
 ![Etapa 5 Diagrama de Secuencia del CU13 Registrar Bedel](https://github.com/user-attachments/assets/383cd824-5781-4306-bad3-ddcb6151a9c0)
@@ -54,5 +53,16 @@ You can switch between diagrams.
 
 [Take a look at any](https://viewer.diagrams.net/?tags=%7B%7D&lightbox=1&highlight=0000ff&layers=1&nav=1&title=Etapa%206%3A%20Diagramas%20de%20Secuencia.drawio#Uhttps%3A%2F%2Fdrive.google.com%2Fuc%3Fid%3D1Rdd4bfmVAIRpdIXVgMuDPwdoYZeVGevu%26export%3Ddownload).
 You can switch between diagrams.
+
+You can look at these, more detailed sequence diagrams for those use cases: 
+
+### Etapa 6: Diagrama de Secuencia del CU01 Registrar Reserva
+
+![Etapa 6 Diagrama de Secuencia del CU01 Registrar Reserva](https://github.com/user-attachments/assets/ad9232ad-0835-41cb-b65d-2a8c69d51c81)
+
+### Etapa 6: Diagrama de Secuencia del CU05 Obtener Disponibilidad de Aulas
+
+![Etapa 6 Diagrama de Secuencia del CU05 Obtener Disponibilidad de Aulas](https://github.com/user-attachments/assets/ed3df552-0f06-47a8-97c2-4739f78e5405)
+
 
 
